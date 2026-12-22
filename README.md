@@ -2,6 +2,8 @@
 
 A beginner-friendly C program that generates random directed graphs using an adjacency matrix and calculates the in-degree and out-degree of every vertex.
 
+**Source:** https://github.com/Jixsaw79/Random-Directed-Graph
+
 ## Project Objectives
 
 - Generate random directed graphs with different numbers of vertices.
@@ -34,6 +36,8 @@ The program tests these graph sizes:
 
 - **Time Complexity:** O(n²), because the program checks every cell in the n × n adjacency matrix.
 - **Space Complexity:** O(n²), because the adjacency matrix stores n × n values.
+
+The measured interval covers degree calculation and the degree-total verification only; random graph generation and output printing are excluded.
 
 ## Requirements
 
